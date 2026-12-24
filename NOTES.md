@@ -1,13 +1,9 @@
-Duck Hunter '84 TV 1.0.1
+Duck Hunter '84 TV 1.0.2: the remote and a controller each aim for their own hunter.
 
-- Taking a phone off from the TV works now: it only comes back if somebody scans the code again.
-- The results stay up. A press of OK meant for the last bird no longer starts the next hunt.
-- Hunting alone in Endless shows your shells beside your lives, and bigger flights come with extra shells.
-- The goose levels give you enough shells to bring down every goose.
-- The music plays right through a hunt, thunder rolls on Thunder Moor, and the night sounds stay clear.
-- Names with accents show properly during a hunt.
-- Stars go by your own shots, and holding the trigger steadies a phone's aim.
-- The Daily Hunt's birds now fly the same way for everyone.
-- Fixes to doves, clays, streaks, coins, replays, moving to a new phone and changing the join code.
+- With the TV remote and a game controller in the same hunt, each now aims for its own hunter. On TVs that list their own remote as a controller, the two could be mixed up.
 
-For Android TV, Google TV and Fire TV with Android 8 or later.
+Everything saved on the TV stays when you update.
+
+Android TV, Google TV or Fire TV, Android 8 or later. Free, with no adverts and no tracking.
+
+Details and downloads: https://torusapps.com/duckhunter84tv/
