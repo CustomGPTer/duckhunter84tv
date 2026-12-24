@@ -1,10 +1,13 @@
-Duck Hunter '84 TV 1.0.0
+Duck Hunter '84 TV 1.0.1
 
-- First release: the 1984 duck shoot on your TV, with your phone as the light gun.
-- Games A, B and C by the original rules, for one hunter or two at the same birds.
-- A 120-level Campaign with six bosses, Endless, the Daily Hunt, duels and turns for up to four.
-- Works with the TV remote and Bluetooth game controllers too, and Bramble can take the second place.
-- Guns, upgrades, 33 awards and high scores for every hunter, kept on the TV.
-- Updates itself from torusapps.com once you allow it under Install unknown apps.
+- Taking a phone off from the TV works now: it only comes back if somebody scans the code again.
+- The results stay up. A press of OK meant for the last bird no longer starts the next hunt.
+- Hunting alone in Endless shows your shells beside your lives, and bigger flights come with extra shells.
+- The goose levels give you enough shells to bring down every goose.
+- The music plays right through a hunt, thunder rolls on Thunder Moor, and the night sounds stay clear.
+- Names with accents show properly during a hunt.
+- Stars go by your own shots, and holding the trigger steadies a phone's aim.
+- The Daily Hunt's birds now fly the same way for everyone.
+- Fixes to doves, clays, streaks, coins, replays, moving to a new phone and changing the join code.
 
 For Android TV, Google TV and Fire TV with Android 8 or later.
