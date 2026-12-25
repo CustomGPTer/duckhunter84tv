@@ -1,9 +1,7 @@
-Duck Hunter '84 TV 1.0.3: phones stay awake during a hunt.
+Duck Hunter '84 TV 1.0.4
 
-- **Phones stay awake.** A phone's screen used to turn off in the middle of a hunt if you didn't touch it, unless it was pointing at the TV. It now stays on however you aim, and goes to sleep as usual once the TV is off.
+New
+- Now in eight languages: English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese.
+- Duck Hunter '84 TV follows your TV's language, or pick one in Settings > Language. The pages on your phones change with it.
 
-Everything saved on the TV stays when you update.
-
-Android TV, Google TV or Fire TV, Android 8 or later. Free, with no adverts and no tracking.
-
-Details and downloads: https://torusapps.com/duckhunter84tv/
+Nothing else has changed. Install over your current Duck Hunter '84 TV to keep everything.
