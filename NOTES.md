@@ -1,6 +1,6 @@
-Duck Hunter '84 TV 1.0.2: the remote and a controller each aim for their own hunter.
+Duck Hunter '84 TV 1.0.3: phones stay awake during a hunt.
 
-- With the TV remote and a game controller in the same hunt, each now aims for its own hunter. On TVs that list their own remote as a controller, the two could be mixed up.
+- **Phones stay awake.** A phone's screen used to turn off in the middle of a hunt if you didn't touch it, unless it was pointing at the TV. It now stays on however you aim, and goes to sleep as usual once the TV is off.
 
 Everything saved on the TV stays when you update.
 
