@@ -1,8 +1,12 @@
-Duck Hunter '84 TV 1.0.5: the remote always answers, even on a very slow TV.
+Duck Hunter '84 TV 1.0.6: put right for people joining on an older phone.
 
-- On a slow TV, Duck Hunter '84 TV could stop answering the remote for several seconds while it opened, and Android could then close it. That's fixed: the picture behind the menus now waits for the TV to catch up.
-- Nothing looks or plays any differently.
+- Phones with an older browser can aim and shoot again. The aiming area and the control pad were missing.
+- The pictures to choose from are no longer squashed on those phones.
+
+It affected iPhones that stop at iOS 15, such as the 6s and 7, and Android browsers from before late 2022. Nothing changes on newer phones or on the TV.
 
 Everything saved on the TV stays when you update.
 
-More: https://torusapps.com/duckhunter84tv/
+Android TV, Google TV or Fire TV, Android 8 or later. Free, with no adverts and no tracking.
+
+Details and downloads: https://torusapps.com/duckhunter84tv/
