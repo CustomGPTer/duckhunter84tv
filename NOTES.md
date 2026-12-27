@@ -1,12 +1,11 @@
-Duck Hunter '84 TV 1.0.6: put right for people joining on an older phone.
+Duck Hunter '84 TV 1.0.7: a much lighter picture for the TV, and hunts that survive a change of settings.
 
-- Phones with an older browser can aim and shoot again. The aiming area and the control pad were missing.
-- The pictures to choose from are no longer squashed on those phones.
-
-It affected iPhones that stop at iOS 15, such as the 6s and 7, and Android browsers from before late 2022. Nothing changes on newer phones or on the TV.
+- The TV has about 40% less to paint in every picture. Sky and scenery hidden behind something else are left out, and it looks the same.
+- Changing the TV's text size or language in the middle of a hunt no longer loses it.
+- On a slow TV the hunt keeps its proper speed and shows fewer pictures of it. It used to slow down as well.
+- With picture effects on Automatic, a TV that can't keep up gets a lighter picture sooner, and tries a better one again later.
+- On TVs that run their apps in 4K, the game draws in 1080p and the TV scales it up.
 
 Everything saved on the TV stays when you update.
 
-Android TV, Google TV or Fire TV, Android 8 or later. Free, with no adverts and no tracking.
-
-Details and downloads: https://torusapps.com/duckhunter84tv/
+More: https://torusapps.com/duckhunter84tv/
