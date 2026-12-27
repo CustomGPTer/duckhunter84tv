@@ -1,10 +1,7 @@
-Duck Hunter '84 TV 1.0.7: a much lighter picture for the TV, and hunts that survive a change of settings.
+Duck Hunter '84 TV 1.0.8: replays of your best shot show the whole place again.
 
-- The TV has about 40% less to paint in every picture. Sky and scenery hidden behind something else are left out, and it looks the same.
-- Changing the TV's text size or language in the middle of a hunt no longer loses it.
-- On a slow TV the hunt keeps its proper speed and shows fewer pictures of it. It used to slow down as well.
-- With picture effects on Automatic, a TV that can't keep up gets a lighter picture sooner, and tries a better one again later.
-- On TVs that run their apps in 4K, the game draws in 1080p and the TV scales it up.
+- In 1.0.7, a replay of a shot near the side of the screen had part of the scenery missing. It's all there again.
+- Replays no longer go past the edge of the place and show black at the side. That was there before 1.0.7 too.
 
 Everything saved on the TV stays when you update.
 
